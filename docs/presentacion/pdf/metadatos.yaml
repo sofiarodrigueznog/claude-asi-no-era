@@ -1,0 +1,35 @@
+title-meta: "Guion del video de presentación"
+author-meta: "Denys Rodríguez, Paulo Villalobos, David Villegas"
+subject: "Teoría de Grafos INFO1158: Proyecto práctico final"
+lang: es
+documentclass: article
+classoption:
+  - 11pt
+  - a4paper
+geometry:
+  - margin=2.3cm
+colorlinks: true
+linkcolor: black
+urlcolor: blue
+header-includes:
+  - |
+    ```{=latex}
+    \linespread{1.1}
+    \setlength{\parskip}{0.5em}
+    \setlength{\parindent}{0pt}
+    \usepackage{fancyhdr}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \fancyhead[L]{\small Guion del video: Simulador de una red de distribución de paquetes}
+    \fancyhead[R]{\small INFO1158}
+    \fancyfoot[C]{\thepage}
+    \renewcommand{\headrulewidth}{0.4pt}
+    \setlength{\headheight}{14pt}
+    \usepackage{graphicx}
+    \makeatletter
+    % Salta de página si no queda el espacio pedido (lo usa el filtro con los bloques de código).
+    \newcommand{\necesitoespacio}[1]{\par\penalty-100\begingroup
+      \dimen@=#1\relax\dimen@ii=\pagegoal\advance\dimen@ii-\pagetotal
+      \ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\break\fi\endgroup}
+    \makeatother
+    ```
