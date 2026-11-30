@@ -341,12 +341,12 @@ def html_del_grafo(grafo: Network) -> str:
 
 def main() -> None:
     """Dibuja la interfaz: red, modificaciones, cálculo y resultado."""
-    st.set_page_config(page_title="Simulador de red de flujo", page_icon="📦", layout="wide")
+    st.set_page_config(page_title="Simulador de red de flujo", layout="wide")
     # El selector de configuración ya está creado cuando se pulsa «Restablecer»;
     # su clave solo se puede cambiar antes de volver a dibujar el widget.
     if st.session_state.pop("_restablecer_configuracion", False):
         st.session_state["configuracion"] = CONFIGURACION_INICIAL
-    st.title("📦 Simulador de una red de distribución de paquetes")
+    st.title("Simulador de una red de distribución de paquetes")
     st.caption(
         "Red inicial: `data/red_inicial.json` · las flechas indican el sentido de cada ruta "
         "y la etiqueta su capacidad en paquetes/h. Puedes modificarla desde la barra lateral."
